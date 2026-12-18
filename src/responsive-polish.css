@@ -1,0 +1,120 @@
+/* Fluid sizing for the Grow Path demo. Keep type and spacing comfortable
+   from laptop widths through large desktop screens. */
+.gp-site {
+  font-size: clamp(1rem, 0.88vw, 1.125rem);
+}
+
+.gp-topbar {
+  min-height: 2.25rem;
+  height: auto;
+  padding-inline: max(1.5rem, calc((100% - 110rem) / 2));
+  font-size: 0.7rem;
+}
+
+.gp-header {
+  min-height: 5rem;
+  height: auto;
+  padding-inline: max(1.5rem, calc((100% - 110rem) / 2));
+}
+
+.gp-brand { gap: 0.65rem; }
+.gp-brand > img { width: 2.75rem; height: 2.75rem; }
+.gp-brand b { font-size: 1.1rem; }
+.gp-brand small { font-size: 0.5rem; }
+.gp-header nav { gap: clamp(0.8rem, 1.5vw, 1.75rem); }
+.gp-header nav a,
+.gp-header nav button { font-size: 0.78rem; }
+.gp-header-actions { gap: 0.75rem; }
+.gp-cart { width: 2.75rem; height: 2.75rem; justify-content: center; padding: 0; }
+.gp-cart > b { width: 1.1rem; height: 1.1rem; font-size: 0.65rem; }
+.gp-demo { min-height: 2.75rem; padding-inline: 1.1rem; font-size: 0.78rem; }
+
+.gp-home-categories {
+  width: min(calc(100% - 4rem), 110rem);
+  max-width: none;
+  padding: clamp(3rem, 5vw, 5rem) 0 clamp(3.5rem, 5.5vw, 5.5rem);
+}
+
+.gp-home-heading { gap: 2rem; margin-bottom: 1.75rem; }
+.gp-home-heading h2 { font-size: clamp(2.25rem, 3vw, 3.25rem); }
+.gp-home-heading > p { max-width: 31rem; font-size: 0.9rem; }
+.gp-home-cards { gap: 1.25rem; }
+.gp-home-card-index { padding: 0.9rem 1rem 0; font-size: 0.68rem; }
+.gp-home-card-art { height: clamp(12rem, 15vw, 17rem); margin: 0.8rem 0.9rem 0; }
+.gp-home-card-bottom { padding: 1rem 1rem 1.1rem; }
+.gp-home-card-bottom b { font-size: 1.2rem; }
+.gp-home-card-bottom small { font-size: 0.72rem; }
+.gp-home-card-bottom i { width: 2.4rem; height: 2.4rem; }
+.gp-home-note { margin-top: 1.5rem; font-size: 0.7rem; }
+.gp-home-note i { width: 1.5rem; }
+
+.gp-catalog-page {
+  width: min(100%, 110rem);
+  max-width: none;
+  min-height: calc(100vh - 7.25rem);
+  margin-inline: auto;
+  padding: clamp(2rem, 4vw, 3.5rem) max(2rem, calc((100% - 100rem) / 2)) 4rem;
+}
+
+.gp-page-intro h1 { font-size: clamp(2.5rem, 3.5vw, 3.5rem); }
+.gp-page-intro p { font-size: 0.9rem; }
+.gp-page-type-tabs button { padding: 0.75rem 1rem; font-size: 0.75rem; }
+.gp-catalog-page .gp-grid-products { gap: 1.25rem; }
+
+.gp-footer {
+  padding: 2rem max(2rem, calc((100% - 110rem) / 2)) 1.25rem;
+}
+.gp-footer > p,
+.gp-footer > div,
+.gp-footer > small { font-size: 0.75rem; }
+
+@media (max-width: 64rem) {
+  .gp-home-categories { width: min(calc(100% - 3rem), 90rem); }
+  .gp-header { padding-inline: 1.5rem; }
+  .gp-header nav { gap: 0.8rem; }
+  .gp-header nav a,
+  .gp-header nav button { font-size: 0.7rem; }
+}
+
+@media (max-width: 53.125rem) {
+  .gp-header {
+    min-height: 4.5rem;
+    padding: 0.5rem 1rem;
+  }
+  .gp-header nav {
+    flex: 1 0 100%;
+    height: 2.75rem;
+    gap: 1.35rem;
+  }
+  .gp-header nav a,
+  .gp-header nav button { font-size: 0.8rem; }
+  .gp-home-categories {
+    width: min(calc(100% - 2rem), 42rem);
+    padding: 2.5rem 0 3rem;
+  }
+  .gp-home-heading { margin-bottom: 1.25rem; }
+  .gp-home-heading h2 { font-size: clamp(2rem, 7vw, 2.75rem); }
+  .gp-home-heading > p { font-size: 0.9rem; }
+  .gp-home-cards { gap: 0.8rem; }
+  .gp-home-card { min-height: 9.5rem; }
+  .gp-home-card-index { padding: 0.75rem 0.7rem 0; font-size: 0.62rem; }
+  .gp-home-card-art { min-height: 9.5rem; margin: 0; }
+  .gp-home-card-bottom { padding: 0.5rem 0.7rem 0.75rem; }
+  .gp-home-card-bottom b { font-size: 1rem; }
+  .gp-home-card-bottom small { font-size: 0.68rem; }
+  .gp-home-note { font-size: 0.65rem; }
+  .gp-catalog-page { padding: 1.5rem 1rem 3rem; }
+  .gp-page-intro h1 { font-size: 2.25rem; }
+  .gp-page-intro p { font-size: 0.85rem; }
+  .gp-page-type-tabs button { padding: 0.65rem 0.75rem; font-size: 0.72rem; }
+  .gp-footer { padding: 1.5rem 1rem 1rem; }
+}
+
+@media (max-width: 25rem) {
+  .gp-topbar { font-size: 0.62rem; }
+  .gp-brand > img { width: 2.25rem; height: 2.25rem; }
+  .gp-brand b { font-size: 0.95rem; }
+  .gp-demo { min-height: 2.35rem; padding-inline: 0.7rem; font-size: 0.7rem; }
+  .gp-home-card-bottom small { font-size: 0.62rem; }
+  .gp-home-note { gap: 0.35rem; font-size: 0.58rem; }
+}

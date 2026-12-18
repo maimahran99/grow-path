@@ -8,5 +8,6 @@ import './catalog-layout.css';
 import './hero-fix.css';
 import './wide-layout.css';
 import './focused-home.css';
+import './responsive-polish.css';
 
 createRoot(document.getElementById('root')).render(<React.StrictMode><App /></React.StrictMode>);
