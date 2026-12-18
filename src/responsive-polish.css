@@ -2,6 +2,14 @@
    from laptop widths through large desktop screens. */
 .gp-site {
   font-size: clamp(1rem, 0.88vw, 1.125rem);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+.gp-site > main {
+  flex: 1 0 auto;
 }
 
 .gp-topbar {
@@ -62,6 +70,8 @@
 .gp-catalog-page .gp-grid-products { gap: 1.25rem; }
 
 .gp-footer {
+  width: 100%;
+  margin-top: auto;
   padding: 2rem max(2rem, calc((100% - 110rem) / 2)) 1.25rem;
 }
 .gp-footer > p,
