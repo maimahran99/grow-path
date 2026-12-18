@@ -1,0 +1,11 @@
+@media (min-width: 1440px) {
+  .gp-header { padding-inline: max(36px, calc((100% - 1680px) / 2)); }
+  .gp-hero { padding-inline: max(36px, calc((100% - 1680px) / 2)); }
+  .gp-category-rail { max-width: 1680px; }
+  .gp-catalog,
+  .gp-industries { max-width: none; padding-inline: max(48px, calc((100% - 1680px) / 2)); }
+  .gp-one365 { max-width: none; padding-inline: max(56px, calc((100% - 1500px) / 2)); }
+  .gp-why { padding-inline: max(56px, calc((100% - 1680px) / 2)); }
+  .gp-stories { max-width: none; padding-inline: max(72px, calc((100% - 1640px) / 2)); }
+  .gp-footer { padding-inline: max(48px, calc((100% - 1680px) / 2)); }
+}
